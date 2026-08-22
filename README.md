@@ -127,12 +127,6 @@ Contributions are welcome! Please feel free to submit pull requests.
 
 This project is proprietary software. All rights reserved.
 
-## Contact
-
-For inquiries and support:
-- Email: contact@pisonet.com
-- Support Hours: Monday - Saturday, 9AM - 6PM
-
 ## Version History
 
 ### Version 1.0.0 (2025)
