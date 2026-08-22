@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - Pisonet Kiosk System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .page-header {
+            padding: 120px 50px 40px;
+            text-align: center;
+            background: linear-gradient(160deg, #1a1a2e, #0d1117);
+        }
+        
+        .page-header h1 {
+            font-size: 40px;
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+        
+        .page-header p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 16px;
+        }
+        
+        .features-detailed {
+            padding: 40px 50px 60px;
+        }
+        
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .feature-list {
+            text-align: left;
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+        
+        .feature-list li {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PISONET</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="themes.html">Themes</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="security.html">Security</a>
+            <a href="download.html">Download</a>
+            <a href="about.html">About</a>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <section class="page-header">
+        <h1 class="animate-fade-up">Our Features</h1>
+        <p>Everything you need to run a successful pisonet business</p>
+    </section>
+
+    <section class="features-detailed">
+        <div class="feature-grid stagger">
+            <div class="card">
+                <h3>Coin Integration</h3>
+                <p>Hardware coin acceptor support</p>
+                <ul class="feature-list">
+                    <li>CH340 USB support</li>
+                    <li>Auto COM port detection</li>
+                    <li>RTS/DTR control</li>
+                    <li>Real-time pulse detection</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Real-time Timer</h3>
+                <p>Live countdown with warnings</p>
+                <ul class="feature-list">
+                    <li>Visual countdown display</li>
+                    <li>Color-coded warnings</li>
+                    <li>System tray minimize</li>
+                    <li>Auto-restore on warning</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Promo System</h3>
+                <p>Keep players coming back</p>
+                <ul class="feature-list">
+                    <li>Daily Free Credit</li>
+                    <li>Attendance Streak</li>
+                    <li>Coin Rewards (2 tiers)</li>
+                    <li>Admin configurable</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>User Management</h3>
+                <p>Complete account control</p>
+                <ul class="feature-list">
+                    <li>User registration/login</li>
+                    <li>Credit management</li>
+                    <li>Block account sharing</li>
+                    <li>Play history tracking</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Shop Hours</h3>
+                <p>Automate your business hours</p>
+                <ul class="feature-list">
+                    <li>Open/Close times</li>
+                    <li>Closing warnings</li>
+                    <li>Auto-logout on close</li>
+                    <li>Block new logins</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Announcements</h3>
+                <p>Communicate with players</p>
+                <ul class="feature-list">
+                    <li>Scrolling marquee</li>
+                    <li>Custom messages</li>
+                    <li>Pricing display</li>
+                    <li>Auto-updates</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

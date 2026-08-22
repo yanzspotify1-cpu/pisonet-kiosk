@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Pisonet Kiosk System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .page-header {
+            padding: 120px 50px 40px;
+            text-align: center;
+            background: linear-gradient(160deg, #1a1a2e, #0d1117);
+        }
+        
+        .page-header h1 {
+            font-size: clamp(28px, 4vw, 40px);
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+        
+        .page-header p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: clamp(13px, 1.5vw, 16px);
+        }
+        
+        .about-section {
+            padding: 40px 50px 60px;
+        }
+        
+        .about-container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .facebook-card {
+            background: linear-gradient(135deg, rgba(24, 119, 242, 0.1), rgba(24, 119, 242, 0.05));
+            border: 2px solid #1877F2;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 20px;
+            transition: all 0.3s;
+        }
+        
+        .facebook-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(24, 119, 242, 0.2);
+        }
+        
+        .facebook-icon {
+            width: 50px;
+            height: 50px;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #1877F2;
+            border-radius: 50%;
+            color: #fff;
+            font-size: 24px;
+            font-weight: 900;
+        }
+        
+        .facebook-card h2 {
+            color: #1877F2;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        
+        .facebook-card p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+        
+        .facebook-link {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #1877F2;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            transition: all 0.3s;
+            letter-spacing: 1px;
+        }
+        
+        .facebook-link:hover {
+            background: #0d6efd;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(24, 119, 242, 0.4);
+        }
+        
+        .gcash-card {
+            background: linear-gradient(135deg, rgba(0, 100, 255, 0.1), rgba(0, 150, 255, 0.05));
+            border: 2px solid #0080ff;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        
+        .gcash-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 128, 255, 0.2);
+        }
+        
+        .gcash-card h2 {
+            color: #0080ff;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        
+        .gcash-card > p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+        
+        .gcash-label {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+        
+        .gcash-number {
+            font-size: 28px;
+            font-weight: 900;
+            color: #fff;
+            letter-spacing: 3px;
+            margin: 10px 0;
+            font-family: 'SF Mono', 'Cascadia Code', 'Consolas', monospace;
+        }
+        
+        .copy-btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #0080ff;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: 'Segoe UI', sans-serif;
+            margin-top: 10px;
+        }
+        
+        .copy-btn:hover {
+            background: #0066cc;
+            transform: translateY(-2px);
+        }
+        
+        .developer-info {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .developer-info p {
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PISONET</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="themes.html">Themes</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="security.html">Security</a>
+            <a href="download.html">Download</a>
+            <a href="about.html" class="active">About</a>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <section class="page-header">
+        <h1 class="animate-fade-up">Support & Contact</h1>
+        <p>Connect with us and support the development</p>
+    </section>
+
+    <section class="about-section">
+        <div class="about-container stagger">
+            <div class="facebook-card">
+                <div class="facebook-icon">f</div>
+                <h2>Facebook Page</h2>
+                <p>Follow us for updates and announcements</p>
+                <a href="https://www.facebook.com/profile.php?id=61593855200951" class="facebook-link" target="_blank">Visit Facebook Page</a>
+            </div>
+            
+            <div class="gcash-card">
+                <h2>Donate via GCash</h2>
+                <p>Feel free to support my ongoing development and improvements</p>
+                <div class="gcash-label">GCash Number</div>
+                <div class="gcash-number" id="gcashNumber">09655742233</div>
+                <button class="copy-btn" onclick="copyGcash()">Copy Number</button>
+            </div>
+            
+            <div class="developer-info">
+                <p>© 2025 Pisonet Kiosk System</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script>
+        function copyGcash() {
+            const gcashNumber = document.getElementById('gcashNumber').textContent;
+            navigator.clipboard.writeText(gcashNumber).then(() => {
+                const btn = document.querySelector('.copy-btn');
+                btn.textContent = 'Copied!';
+                setTimeout(() => {
+                    btn.textContent = 'Copy Number';
+                }, 2000);
+            }).catch(() => {
+                alert('Failed to copy. Please copy manually: ' + gcashNumber);
+            });
+        }
+    </script>
+</body>
+</html>

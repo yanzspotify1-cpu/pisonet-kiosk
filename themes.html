@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Themes - Pisonet Kiosk System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .page-header {
+            padding: 120px 50px 40px;
+            text-align: center;
+            background: linear-gradient(160deg, #1a1a2e, #0d1117);
+        }
+        
+        .page-header h1 {
+            font-size: 40px;
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+        
+        .page-header p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 16px;
+        }
+        
+        .themes-showcase {
+            padding: 40px 50px 60px;
+        }
+        
+        .theme-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .theme-colors {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            margin: 15px 0;
+        }
+        
+        .color-dot {
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .theme-features {
+            text-align: left;
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        
+        .theme-features li {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 4px;
+        }
+        
+        .theme-base h3 { color: #fff; }
+        .theme-zenitsu h3 { color: #FFD700; }
+        .theme-cyberpunk h3 { color: #bf00ff; }
+        .theme-neon h3 { color: #00e5ff; }
+        
+        .coming-soon {
+            border: 2px dashed rgba(255, 215, 0, 0.3);
+            background: rgba(255, 215, 0, 0.02);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+        }
+        
+        .coming-soon h3 {
+            color: rgba(255, 215, 0, 0.5);
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+        
+        .coming-soon p {
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PISONET</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="themes.html">Themes</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="security.html">Security</a>
+            <a href="download.html">Download</a>
+            <a href="about.html">About</a>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <section class="page-header">
+        <h1 class="animate-fade-up">Theme Gallery</h1>
+        <p>Choose from multiple stunning themes for your kiosk</p>
+    </section>
+
+    <section class="themes-showcase">
+        <div class="theme-grid stagger">
+            <div class="card theme-base">
+                <h3>Base</h3>
+                <p>Clean and professional default theme</p>
+                <div class="theme-colors">
+                    <div class="color-dot" style="background: #fff;"></div>
+                    <div class="color-dot" style="background: #4CAF50;"></div>
+                    <div class="color-dot" style="background: #1a1a2e;"></div>
+                </div>
+                <ul class="theme-features">
+                    <li>Simple and clean</li>
+                    <li>Easy on eyes</li>
+                    <li>Professional look</li>
+                </ul>
+            </div>
+            
+            <div class="card theme-zenitsu">
+                <h3>Zenitsu</h3>
+                <p>Thunder breathing inspired theme</p>
+                <div class="theme-colors">
+                    <div class="color-dot" style="background: #FFD700;"></div>
+                    <div class="color-dot" style="background: #FF8C00;"></div>
+                    <div class="color-dot" style="background: #0a0a00;"></div>
+                </div>
+                <ul class="theme-features">
+                    <li>Lightning animations</li>
+                    <li>Russo One font</li>
+                    <li>Electric glow effects</li>
+                </ul>
+            </div>
+            
+            <div class="card theme-cyberpunk">
+                <h3>Cyberpunk</h3>
+                <p>Purple neon with glitch effects</p>
+                <div class="theme-colors">
+                    <div class="color-dot" style="background: #bf00ff;"></div>
+                    <div class="color-dot" style="background: #00f0ff;"></div>
+                    <div class="color-dot" style="background: #0a0a0a;"></div>
+                </div>
+                <ul class="theme-features">
+                    <li>Glitch animations</li>
+                    <li>Rajdhani/Orbitron fonts</li>
+                    <li>Neon purple glow</li>
+                </ul>
+            </div>
+            
+            <div class="card theme-neon">
+                <h3>Neon</h3>
+                <p>Bright cyan and magenta glow</p>
+                <div class="theme-colors">
+                    <div class="color-dot" style="background: #00e5ff;"></div>
+                    <div class="color-dot" style="background: #ff00e5;"></div>
+                    <div class="color-dot" style="background: #1a0030;"></div>
+                </div>
+                <ul class="theme-features">
+                    <li>Neon flicker effects</li>
+                    <li>Cyan/magenta colors</li>
+                    <li>Futuristic feel</li>
+                </ul>
+            </div>
+            
+            <div class="card coming-soon">
+                <h3>More Soon</h3>
+                <p>Additional themes in development</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

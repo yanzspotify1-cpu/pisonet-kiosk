@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How It Works - Pisonet Kiosk System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .page-header {
+            padding: 120px 50px 40px;
+            text-align: center;
+            background: linear-gradient(160deg, #1a1a2e, #0d1117);
+        }
+        
+        .page-header h1 {
+            font-size: 40px;
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+        
+        .page-header p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 16px;
+        }
+        
+        .steps-section {
+            padding: 40px 50px 60px;
+        }
+        
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .step {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #FFD700, #FF8C00);
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 900;
+            margin: 0 auto 15px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        .step h3 {
+            font-size: 18px;
+            color: #FFD700;
+            margin-bottom: 8px;
+        }
+        
+        .step p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .flow-diagram {
+            padding: 40px 50px 60px;
+            background: linear-gradient(160deg, #0d1117, #1a1a2e);
+        }
+        
+        .flow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .flow-item {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            border-radius: 8px;
+            padding: 12px 16px;
+            font-weight: 600;
+            color: #FFD700;
+            font-size: 13px;
+        }
+        
+        .flow-arrow {
+            font-size: 20px;
+            color: #FFD700;
+        }
+        
+        .detailed-flow {
+            padding: 40px 50px 60px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .flow-step {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            align-items: flex-start;
+        }
+        
+        .flow-step-number {
+            width: 35px;
+            height: 35px;
+            background: linear-gradient(135deg, #FFD700, #FF8C00);
+            color: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 16px;
+            flex-shrink: 0;
+        }
+        
+        .flow-step-content h3 {
+            font-size: 16px;
+            color: #FFD700;
+            margin-bottom: 5px;
+        }
+        
+        .flow-step-content p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PISONET</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="themes.html">Themes</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="security.html">Security</a>
+            <a href="download.html">Download</a>
+            <a href="about.html">About</a>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <section class="page-header">
+        <h1 class="animate-fade-up">How It Works</h1>
+        <p>Complete player flow from login to logout</p>
+    </section>
+
+    <section class="steps-section">
+        <div class="steps stagger">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Login / Register</h3>
+                <p>Player logs into their account or creates a new one</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Dashboard</h3>
+                <p>Shows credit balance and available promos</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Insert Coin</h3>
+                <p>Coin acceptor activates, player adds credit</p>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <h3>Play Now</h3>
+                <p>Player clicks Play Now with available credit</p>
+            </div>
+            <div class="step">
+                <div class="step-number">5</div>
+                <h3>Timer Session</h3>
+                <p>Countdown starts, player uses the PC</p>
+            </div>
+            <div class="step">
+                <div class="step-number">6</div>
+                <h3>Logout</h3>
+                <p>Manual logout or auto-logout when credit expires</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="flow-diagram">
+        <h2 class="section-title">System Flow</h2>
+        <div class="flow">
+            <div class="flow-item">Login</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-item">Dashboard</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-item">Insert Coin</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-item">Play Now</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-item">Timer</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-item">Logout</div>
+        </div>
+    </section>
+
+    <section class="detailed-flow">
+        <h2 class="section-title">Detailed Process</h2>
+        
+        <div class="flow-step">
+            <div class="flow-step-number">1</div>
+            <div class="flow-step-content">
+                <h3>Login or Register</h3>
+                <p>Player enters username and password. New users can register an account. The system checks if the account is already logged in on another PC.</p>
+            </div>
+        </div>
+        
+        <div class="flow-step">
+            <div class="flow-step-number">2</div>
+            <div class="flow-step-content">
+                <h3>Dashboard Display</h3>
+                <p>Shows credit balance, Daily Free Credit progress, Attendance Streak, and Coin Rewards. Play Now button is disabled if no credit.</p>
+            </div>
+        </div>
+        
+        <div class="flow-step">
+            <div class="flow-step-number">3</div>
+            <div class="flow-step-content">
+                <h3>Coin Insertion</h3>
+                <p>Coin acceptor is enabled after login. Player inserts coins to add credit. Coin value is converted to minutes based on admin settings.</p>
+            </div>
+        </div>
+        
+        <div class="flow-step">
+            <div class="flow-step-number">4</div>
+            <div class="flow-step-content">
+                <h3>Play Now</h3>
+                <p>Player clicks Play Now button (enabled if credit is available). Lockscreen hides and Timer Session window opens.</p>
+            </div>
+        </div>
+        
+        <div class="flow-step">
+            <div class="flow-step-number">5</div>
+            <div class="flow-step-content">
+                <h3>Timer Session</h3>
+                <p>Credit counts down in real-time. Timer can be minimized to system tray. Player can insert more coins to extend time. Promos can be claimed during play.</p>
+            </div>
+        </div>
+        
+        <div class="flow-step">
+            <div class="flow-step-number">6</div>
+            <div class="flow-step-content">
+                <h3>Logout</h3>
+                <p>Player can manually logout, or system auto-logs-out when credit reaches zero or shop closes. Lockscreen reappears for next player.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
