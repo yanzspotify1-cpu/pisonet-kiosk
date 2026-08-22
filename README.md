@@ -37,21 +37,6 @@ Pisonet Kiosk System is a full-featured solution that transforms ordinary PCs in
 - Warning sound on low credit
 - Coin sound on coin insertion
 
-## System Architecture
-┌─────────────────────────────────────┐
-│ SERVER PC │
-│ PisonetServerLauncher.exe │
-│ PisonetServer.exe (Flask+SQLite) │
-└──────────────────┬──────────────────┘
-│ HTTP (port 5000)
-┌───────────┼───────────┐
-▼ ▼ ▼
-┌─────────────┐ ┌─────────────┐ ┌─────────────┐
-│ CLIENT PC 1 │ │ CLIENT PC 2 │ │ CLIENT PC 3 │
-│ Kiosk + Coin│ │ Kiosk + Coin│ │ Kiosk + Coin│
-└─────────────┘ └─────────────┘ └─────────────┘
-
-
 ## Installation
 
 ### Server PC Setup
