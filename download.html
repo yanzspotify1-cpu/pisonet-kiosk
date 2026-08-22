@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download - Pisonet Kiosk System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .page-header {
+            padding: 120px 50px 40px;
+            text-align: center;
+            background: linear-gradient(160deg, #1a1a2e, #0d1117);
+        }
+        
+        .page-header h1 {
+            font-size: 40px;
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+        
+        .page-header p {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 16px;
+        }
+        
+        .download-section {
+            padding: 40px 50px 60px;
+        }
+        
+        .download-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 900px;
+            margin: 0 auto 40px;
+        }
+        
+        .download-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .download-card:hover {
+            border-color: #FFD700;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+        
+        .download-card h3 {
+            font-size: 22px;
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+        
+        .download-card > p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 15px;
+        }
+        
+        .file-list {
+            text-align: left;
+            margin: 0 0 20px 0;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .file-list li {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 8px;
+            list-style: none;
+            line-height: 1.5;
+        }
+        
+        .file-list li:last-child {
+            margin-bottom: 0;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #FFD700, #FF8C00);
+            color: #000;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            transition: all 0.3s;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: auto;
+            cursor: pointer;
+            border: none;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+        }
+        
+        .driver-section {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .driver-section h3 {
+            color: #FFD700;
+            font-size: 22px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .driver-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        
+        .driver-card:hover {
+            border-color: #FFD700;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .driver-card h4 {
+            color: #FFD700;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        
+        .driver-card p {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.6);
+            margin-bottom: 20px;
+        }
+        
+        .driver-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .driver-info span {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.5);
+            background: rgba(0, 0, 0, 0.3);
+            padding: 5px 12px;
+            border-radius: 5px;
+        }
+        
+        .requirements {
+            max-width: 500px;
+            margin: 40px auto 0;
+            text-align: left;
+        }
+        
+        .requirements h3 {
+            color: #FFD700;
+            font-size: 18px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .requirement-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 15px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 8px;
+            margin-bottom: 8px;
+        }
+        
+        .requirement-item span:first-child {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 13px;
+        }
+        
+        .requirement-item span:last-child {
+            color: #FFD700;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        
+        .download-note {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            background: rgba(255, 215, 0, 0.1);
+            border: 1px solid rgba(255, 215, 0, 0.2);
+            border-radius: 10px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .download-note p {
+            font-size: 13px;
+            color: #FFD700;
+            margin-bottom: 5px;
+        }
+        
+        .download-note a {
+            color: #FFD700;
+            text-decoration: underline;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PISONET</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="themes.html">Themes</a>
+            <a href="how-it-works.html">How It Works</a>
+            <a href="security.html">Security</a>
+            <a href="download.html" class="active">Download</a>
+            <a href="about.html">About</a>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <section class="page-header">
+        <h1 class="animate-fade-up">Download</h1>
+        <p>Get the Pisonet Kiosk System for your business</p>
+    </section>
+
+    <section class="download-section">
+        <div class="download-grid stagger">
+            <div class="download-card">
+                <h3>Server Package</h3>
+                <p>For the main server PC that manages all clients</p>
+                <ul class="file-list">
+                    <li>PisonetServer.exe</li>
+                    <li>PisonetServerLauncher.exe</li>
+                </ul>
+                <!-- GOOGLE DRIVE LINK - Replace FILE_ID with your actual Google Drive file ID -->
+                <a href="https://drive.google.com/file/d/1lDqk-6jMiMBalBVmuS5J1sX7-gZjZjDo/view" class="download-btn" target="_blank">Download Server</a>
+            </div>
+            
+            <div class="download-card">
+                <h3>Client Package</h3>
+                <p>For each client PC in your pisonet shop</p>
+                <ul class="file-list">
+                    <li>PisonetKiosk.exe</li>
+                    <li>PisonetCoinDetector.exe</li>
+                    <li>PisonetClientLauncher.exe</li>
+                    <li>client_icon.ico</li>
+                </ul>
+                <!-- GOOGLE DRIVE LINK - Replace FILE_ID with your actual Google Drive file ID -->
+                <a href="https://drive.google.com/file/d/1eh1MCSfJX02enRBfvJRYBaM4-Uyxpzi2/view" class="download-btn" target="_blank">Download Client</a>
+            </div>
+        </div>
+        
+        <div class="driver-section">
+            <h3>Additional Drivers</h3>
+            
+            <div class="driver-card">
+                <h4>CH340 USB-to-Serial Driver</h4>
+                <p>Required for coin acceptor connection on client PCs</p>
+                <div class="driver-info">
+                    <span>Vendor: WCH</span>
+                    <span>Interface: USB to RS232</span>
+                    <span>Compatible: Windows 10/11</span>
+                </div>
+                <!-- GOOGLE DRIVE LINK - Replace FILE_ID with your actual Google Drive file ID -->
+                <a href="https://drive.google.com/file/d/1er9xdKcJzcRl_f-NI7UY5cozHb-RZ5Ne/view" class="download-btn" target="_blank">Download Driver</a>
+            </div>
+        </div>
+        
+        <div class="download-note">
+            <p>📦 Need help with installation?</p>
+            <p>Check our <a href="how-it-works.html">How It Works</a> page for step-by-step instructions.</p>
+        </div>
+        
+        <div class="requirements">
+            <h3>System Requirements</h3>
+            
+            <div class="requirement-item">
+                <span>Operating System</span>
+                <span>Windows 10 / 11 (64-bit)</span>
+            </div>
+            
+            <div class="requirement-item">
+                <span>Server CPU</span>
+                <span>Dual-core or higher</span>
+            </div>
+            
+            <div class="requirement-item">
+                <span>Server RAM</span>
+                <span>4 GB minimum</span>
+            </div>
+            
+            <div class="requirement-item">
+                <span>Client CPU</span>
+                <span>Intel Core i3 or higher</span>
+            </div>
+            
+            <div class="requirement-item">
+                <span>Client RAM</span>
+                <span>8 GB minimum</span>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
